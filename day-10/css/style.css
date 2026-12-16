@@ -29,3 +29,9 @@ p {
     text-transform: uppercase;
 }
 }
+
+/* Group selector */
+h2, h3 {
+    font-family: Arial, sans-serif;
+    margin-bottom: 10px;
+}
