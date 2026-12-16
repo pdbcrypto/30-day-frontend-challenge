@@ -17,6 +17,12 @@ p {
     font-size: 16px;
     line-height: 1.5;
 
+/* ID selector */
+#about-title {
+    color: purple;
+    text-align: left;
+}
+
 /* Class selector */
 .main-heading {
     color: darkgreen;
