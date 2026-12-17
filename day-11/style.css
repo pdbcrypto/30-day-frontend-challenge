@@ -5,3 +5,8 @@
 .box .heading {
     color: blue;
 }
+
+.box {
+    color: blue;
+    font-family: Arial, sans-serif;
+}
