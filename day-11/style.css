@@ -11,3 +11,13 @@
     font-family: Arial, sans-serif;
 border: 3px solid red;
 }
+
+/*
+CSS SPECIFICITY SCORES
+
+h1              = 0-0-0-1
+.heading        = 0-0-1-0
+#title          = 0-1-0-0
+.box .heading   = 0-0-2-0
+.box #title     = 0-1-1-0
+*/
