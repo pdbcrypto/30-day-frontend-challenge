@@ -1,8 +1,7 @@
-
 .heading {
     color: green;
 }
 
-.heading {
-    color: purple;
+.box .heading {
+    color: blue;
 }
