@@ -9,4 +9,5 @@
 .box {
     color: blue;
     font-family: Arial, sans-serif;
+border: 3px solid red;
 }
