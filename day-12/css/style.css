@@ -1,43 +1,174 @@
-/* General page styling */
+
+/* Main page */
 body {
+    font-family: "Roboto", sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #1a1a1a;
     background-color: #f4f7fb;
-    font-family: Arial, sans-serif;
-    color: #333333;
-    margin: 20px;
+    margin: 0;
+    padding: 0;
 }
 
-/* Heading styling */
+/* Headings */
+h1, h2, h3 {
+    font-family: "Poppins", sans-serif;
+    color: #1758b7;
+    font-weight: 600;
+}
+
 h1 {
-    color: darkgreen;
+    font-size: 2rem;
+    text-align: center;
+    letter-spacing: 1px;
+}
+
+h2 {
+    font-size: 1.5rem;
+    text-transform: capitalize;
+}
+
+h3 {
+    font-size: 1.15rem;
+}
+
+/* Header and hero background */
+header {
+    background-color: #1758b7;
+    background-image: linear-gradient(
+        rgba(23, 88, 183, 0.88),
+        rgba(23, 88, 183, 0.88)
+    ), url("https://images.unsplash.com/photo-1497366754035-f200968a6e72");
+    background-size: cover;
+    background-position: center;
+    color: #ffffff;
+    text-align: center;
+    padding: 40px 20px;
+}
+
+header h1,
+header p {
+    color: #ffffff;
+}
+
+/* Navigation */
+nav {
+    margin-top: 20px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: 600;
+    margin: 0 8px;
+}
+
+nav a:hover {
+    color: #e0a526;
+}
+
+/* Main content sections */
+main {
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 15px;
+}
+
+section {
+    background-color: #ffffff;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 10px;
+}
+
+/* Paragraphs and lists */
+p {
+    line-height: 1.6;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+section p {
+    color: #1a1a1a;
+}
+
+/* Profile image */
+figure {
     text-align: center;
 }
 
-/* Paragraph styling */
-p {
-    font-size: 16px;
-    line-height: 1.5;
+figure img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 12px;
 }
 
-/* ID selector */
-#about-title {
-    color: purple;
+figcaption {
+    color: #555555;
+    font-size: 0.9rem;
+}
+
+/* Links and buttons */
+a {
+    color: #1758b7;
+}
+
+button {
+    background-color: #1758b7;
+    color: #ffffff;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    font-family: "Roboto", sans-serif;
+    font-weight: 600;
+}
+
+button:hover {
+    background-color: #e0a526;
+    color: #1a1a1a;
+}
+
+/* Tables and forms */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #dddddd;
+    padding: 10px;
     text-align: left;
 }
 
-/* Class selector */
-.main-heading {
-    color: darkgreen;
-    text-transform: uppercase;
+th {
+    background-color: #1758b7;
+    color: #ffffff;
 }
 
-/* Group selector */
-h2, h3 {
-    font-family: Arial, sans-serif;
-    margin-bottom: 10px;
+input, select, textarea {
+    max-width: 100%;
+    padding: 10px;
+    margin-top: 5px;
+    border: 1px solid #cccccc;
+    border-radius: 5px;
+    font-family: "Roboto", sans-serif;
 }
 
-/* Descendant selector */
-section p {
-    line-height: 1.8;
-    color: darkslategray;
-} 
+/* Footer */
+footer {
+    background-color: #1758b7;
+    color: #ffffff;
+    text-align: center;
+    padding: 20px;
+}
+
+footer p {
+    color: #ffffff;
+}
+
+/* Accent colour */
+strong {
+    color: #1758b7;
+}
