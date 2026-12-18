@@ -1,1 +1,43 @@
- 
+/* General page styling */
+body {
+    background-color: #f4f7fb;
+    font-family: Arial, sans-serif;
+    color: #333333;
+    margin: 20px;
+}
+
+/* Heading styling */
+h1 {
+    color: darkgreen;
+    text-align: center;
+}
+
+/* Paragraph styling */
+p {
+    font-size: 16px;
+    line-height: 1.5;
+}
+
+/* ID selector */
+#about-title {
+    color: purple;
+    text-align: left;
+}
+
+/* Class selector */
+.main-heading {
+    color: darkgreen;
+    text-transform: uppercase;
+}
+
+/* Group selector */
+h2, h3 {
+    font-family: Arial, sans-serif;
+    margin-bottom: 10px;
+}
+
+/* Descendant selector */
+section p {
+    line-height: 1.8;
+    color: darkslategray;
+} 
