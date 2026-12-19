@@ -1,0 +1,183 @@
+/* Apply border-box sizing to every element */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    background-color: #f4f7fb;
+    color: #1a1a1a;
+}
+
+/* Page heading */
+.page-header {
+    background-color: #1758b7;
+    color: white;
+    text-align: center;
+    padding: 30px 20px;
+    border-bottom: 6px solid #e0a526;
+}
+
+.page-header h1 {
+    margin: 0 0 10px;
+}
+
+.page-header p {
+    margin: 0;
+}
+
+/* Main layout */
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 24px;
+    margin: 30px 0;
+    border-left: 5px solid #e0a526;
+    border-radius: 8px;
+}
+
+section h2 {
+    color: #1758b7;
+    margin-top: 0;
+}
+
+/* Profile card */
+.card {
+    width: 320px;
+    max-width: 100%;
+    margin: 40px auto;
+    padding: 24px;
+    border: 1px solid #c5d0e3;
+    border-radius: 12px;
+    background-color: white;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.profile-photo {
+    display: block;
+    width: 150px;
+    height: 150px;
+    max-width: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 4px solid #e0a526;
+    margin: 0 auto 18px;
+}
+
+.card h2 {
+    color: #1758b7;
+    margin: 10px 0;
+}
+
+.card p {
+    margin: 12px 0 20px;
+}
+
+.profile-link {
+    display: inline-block;
+    background-color: #1758b7;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+
+.profile-link:hover {
+    background-color: #e0a526;
+    color: #1a1a1a;
+}
+
+/* Box model demonstration */
+.box-demo {
+    width: 100%;
+    padding: 20px;
+    margin: 20px auto;
+    border: 4px solid #1758b7;
+    background-color: #f4f7fb;
+}
+
+.box-demo p {
+    margin: 8px 0;
+    padding: 8px;
+    background-color: white;
+}
+
+/* Explanation text */
+.explanation {
+    background-color: #f4f7fb;
+    padding: 15px;
+    border-left: 4px solid #e0a526;
+}
+
+/* Display demonstrations */
+.demo-area {
+    padding: 15px;
+    margin: 12px 0 25px;
+    border: 1px solid #c5d0e3;
+    background-color: #f4f7fb;
+}
+
+.demo-area a {
+    background-color: #1758b7;
+    color: white;
+    text-decoration: none;
+    border-radius: 4px;
+}
+
+/* Inline */
+.inline-demo a {
+    display: inline;
+}
+
+/* Inline-block */
+.inline-block-demo a {
+    display: inline-block;
+    padding: 10px 18px;
+    margin: 5px;
+}
+
+/* Block */
+.block-demo a {
+    display: block;
+    padding: 10px;
+    margin: 5px 0;
+}
+
+/* Hidden element */
+.hidden-demo {
+    display: none;
+}
+
+/* Footer */
+footer {
+    background-color: #1758b7;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    border-top: 5px solid #e0a526;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    main {
+        width: 94%;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    .card {
+        width: 100%;
+    }
+}
