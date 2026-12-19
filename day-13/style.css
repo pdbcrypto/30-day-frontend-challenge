@@ -181,3 +181,20 @@ footer {
         width: 100%;
     }
 }
+
+/* Day 13: Consistent CV spacing */
+main section {
+    margin: 24px 0;
+    padding: 24px;
+}
+
+main {
+    padding: 10px 0;
+}
+
+@media (max-width: 600px) {
+    main section {
+        margin: 18px 0;
+        padding: 16px;
+    }
+}
