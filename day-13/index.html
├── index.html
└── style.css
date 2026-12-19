@@ -1,0 +1,103 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Day 13 CSS Box Model and Display Challenge">
+    <title>Day 13 - Box Model and Display</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header class="page-header">
+        <h1>Day 13: The Box Model</h1>
+        <p>Understanding Content, Padding, Border, Margin and Display</p>
+    </header>
+
+    <main>
+
+        <section class="profile-section">
+            <h2>My Profile Card</h2>
+
+            <div class="card">
+                <img
+                    src="https://i.ibb.co/tTW66Bhy/file-0000000089488211b7a8a1dfbb01daa2.png"
+                    alt="My profile photo"
+                    class="profile-photo"
+                >
+
+                <h2>Perfect Deekor</h2>
+
+                <p>
+                    I am a computer specialist and aspiring frontend developer
+                    learning HTML and CSS. I enjoy building beautiful,
+                    responsive websites and improving my technical skills.
+                </p>
+
+                <a href="https://github.com/pdbcrypto" class="profile-link">
+                    Visit My GitHub
+                </a>
+            </div>
+        </section>
+
+        <section class="box-section">
+            <h2>Understanding the CSS Box Model</h2>
+
+            <div class="box-demo">
+                <p>This is the content area.</p>
+                <p>Padding creates space inside the border.</p>
+                <p>The border surrounds the padding.</p>
+                <p>Margin creates space outside the border.</p>
+            </div>
+
+            <p class="explanation">
+                The CSS box model consists of content, padding, border and
+                margin. Each part controls the space an element occupies.
+            </p>
+        </section>
+
+        <section class="display-section">
+            <h2>Understanding CSS Display</h2>
+
+            <h3>1. Display: Inline</h3>
+            <div class="demo-area inline-demo">
+                <a href="#inline">Home</a>
+                <a href="#inline">About</a>
+                <a href="#inline">Contact</a>
+            </div>
+
+            <h3>2. Display: Inline-block</h3>
+            <div class="demo-area inline-block-demo">
+                <a href="#inline-block">Home</a>
+                <a href="#inline-block">About</a>
+                <a href="#inline-block">Contact</a>
+            </div>
+
+            <h3>3. Display: Block</h3>
+            <div class="demo-area block-demo">
+                <a href="#block">Home</a>
+                <a href="#block">About</a>
+                <a href="#block">Contact</a>
+            </div>
+
+            <h3>4. Display: None</h3>
+            <div class="hidden-demo">
+                This element is hidden using display: none.
+            </div>
+
+            <p class="explanation">
+                Inline elements stay on the same line. Inline-block elements
+                stay on the same line but accept width and height. Block
+                elements start on a new line. Display none hides an element.
+            </p>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Day 13 Frontend Development Challenge | TS Academy</p>
+    </footer>
+
+</body>
+</html>
