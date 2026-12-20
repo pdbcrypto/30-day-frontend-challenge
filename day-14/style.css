@@ -1,0 +1,214 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #1a1a1a;
+    line-height: 1.6;
+}
+
+/* Hero section */
+.hero {
+    background-color: #1758b7;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+    border-bottom: 6px solid #e0a526;
+}
+
+/* Sticky navigation */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #1758b7;
+    padding: 15px 10px;
+    text-align: center;
+}
+
+.navbar a {
+    display: inline-block;
+    color: white;
+    text-decoration: none;
+    padding: 8px 12px;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    background-color: #e0a526;
+    color: #1a1a1a;
+    border-radius: 5px;
+}
+
+/* Main content */
+main {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin: 30px 0;
+    border-left: 5px solid #e0a526;
+    border-radius: 8px;
+    min-height: 250px;
+}
+
+h2 {
+    color: #1758b7;
+}
+
+/* Static positioning */
+.practice-box {
+    background-color: #1758b7;
+    color: white;
+    padding: 18px;
+    margin: 20px 0;
+    border-radius: 6px;
+}
+
+.static-box {
+    position: static;
+}
+
+/* Relative positioning */
+.relative-box {
+    position: relative;
+    top: 15px;
+    left: 15px;
+    background-color: #e0a526;
+    color: #1a1a1a;
+}
+
+/* Absolute positioning */
+.card {
+    position: relative;
+    width: 320px;
+    max-width: 100%;
+    margin: 35px auto;
+    padding: 30px 20px;
+    background-color: #f4f7fb;
+    border: 2px solid #c5d0e3;
+    border-radius: 12px;
+    text-align: center;
+}
+
+.badge {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background-color: #e0a526;
+    color: #1a1a1a;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-weight: bold;
+}
+
+/* Fixed positioning demonstration */
+.fixed-demo {
+    background-color: #e0a526;
+    color: #1a1a1a;
+}
+
+/* Sticky demonstration */
+.sticky-demo {
+    background-color: #1758b7;
+}
+
+/* Z-index demonstration */
+.overlap-container {
+    position: relative;
+    height: 200px;
+    background-color: #f4f7fb;
+    border: 2px solid #c5d0e3;
+}
+
+.overlap-box {
+    position: absolute;
+    width: 180px;
+    padding: 25px;
+    text-align: center;
+    border-radius: 8px;
+    color: white;
+}
+
+.box-one {
+    background-color: #1758b7;
+    top: 20px;
+    left: 20px;
+    z-index: 1;
+}
+
+.box-two {
+    background-color: #b77912;
+    top: 75px;
+    left: 90px;
+    z-index: 2;
+}
+
+/* Extra page content */
+.extra-section {
+    min-height: 350px;
+}
+
+/* Back to top */
+.back-to-top {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    z-index: 200;
+    background-color: #e0a526;
+    color: #1a1a1a;
+    text-decoration: none;
+    padding: 12px 18px;
+    border-radius: 30px;
+    font-weight: bold;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+.back-to-top:hover {
+    background-color: #1758b7;
+    color: white;
+}
+
+/* Footer */
+footer {
+    background-color: #1758b7;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    border-top: 5px solid #e0a526;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    main {
+        width: 94%;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    .navbar {
+        padding: 8px 3px;
+    }
+
+    .navbar a {
+        padding: 7px;
+        font-size: 13px;
+    }
+
+    .overlap-box {
+        width: 150px;
+    }
+}
