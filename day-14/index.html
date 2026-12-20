@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Day 14 CSS Positioning Challenge">
+    <title>Day 14 - CSS Positioning</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+    <header class="hero">
+        <h1>Day 14: CSS Positioning</h1>
+        <p>Learning Static, Relative, Absolute, Fixed, Sticky and Z-index</p>
+    </header>
+
+    <nav class="navbar">
+        <a href="#top">Home</a>
+        <a href="#relative">Relative</a>
+        <a href="#absolute">Absolute</a>
+        <a href="#sticky">Sticky</a>
+        <a href="#zindex">Z-index</a>
+    </nav>
+
+    <main>
+
+        <section>
+            <h2>1. Static Positioning</h2>
+            <p>
+                Static is the default position of HTML elements.
+                Elements appear in their normal document order.
+            </p>
+
+            <div class="practice-box static-box">
+                Static Position
+            </div>
+        </section>
+
+        <section id="relative">
+            <h2>2. Relative Positioning</h2>
+            <p>
+                Relative positioning moves an element from its normal
+                position while keeping its original space.
+            </p>
+
+            <div class="practice-box relative-box">
+                Relative Position
+            </div>
+        </section>
+
+        <section id="absolute">
+            <h2>3. Absolute Positioning</h2>
+            <p>
+                An absolutely positioned element is placed relative
+                to its nearest positioned parent.
+            </p>
+
+            <div class="card">
+                <span class="badge">NEW</span>
+                <h3>My Profile Card</h3>
+                <p>
+                    I am Perfect Deekor, a computer specialist
+                    and aspiring frontend developer.
+                </p>
+            </div>
+        </section>
+
+        <section>
+            <h2>4. Fixed Positioning</h2>
+            <p>
+                Fixed elements remain in the same position on the
+                screen even when the page is scrolled.
+            </p>
+
+            <div class="practice-box fixed-demo">
+                Fixed positioning is demonstrated by the
+                Back to Top button.
+            </div>
+        </section>
+
+        <section id="sticky">
+            <h2>5. Sticky Positioning</h2>
+            <p>
+                Scroll this page. The navigation bar stays at
+                the top of the screen because it uses position: sticky.
+            </p>
+
+            <div class="practice-box sticky-demo">
+                Sticky navigation demonstration
+            </div>
+        </section>
+
+        <section id="zindex">
+            <h2>6. Understanding Z-index</h2>
+
+            <p>
+                Z-index controls which positioned element appears
+                in front of another element.
+            </p>
+
+            <div class="overlap-container">
+                <div class="overlap-box box-one">
+                    Box One
+                </div>
+
+                <div class="overlap-box box-two">
+                    Box Two
+                </div>
+            </div>
+
+            <p>
+                Box Two appears in front because it has a higher
+                z-index value.
+            </p>
+        </section>
+
+        <section class="extra-section">
+            <h2>7. More About CSS Positioning</h2>
+            <p>
+                CSS positioning helps developers control where
+                elements appear on a webpage.
+            </p>
+            <p>
+                Relative and absolute positioning work together
+                to create badges, labels and overlays.
+            </p>
+        </section>
+
+    </main>
+
+    <a href="#top" class="back-to-top">↑ Top</a>
+
+    <footer>
+        <p>Day 14 Frontend Development Challenge | TS Academy</p>
+    </footer>
+
+</body>
+</html>
