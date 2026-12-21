@@ -381,3 +381,26 @@ footer p {
     text-decoration: none;
     font-weight: bold;
 }
+
+/* Day 15: Flexbox navigation */
+nav {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+/* Arrange navigation links horizontally */
+nav a {
+    display: inline-block;
+}
+
+/* Centre the page headings */
+header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
