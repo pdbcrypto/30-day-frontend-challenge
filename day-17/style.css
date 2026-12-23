@@ -133,3 +133,37 @@ footer {
     grid-area: footer;
     align-self: end;
 }
+
+/* Day 17: Mobile-first responsive design */
+
+/* Base layout: phones */
+.page-layout {
+    width: 100%;
+    min-width: 0;
+}
+
+.site-header,
+.site-main,
+.site-footer {
+    width: 100%;
+}
+
+.site-nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+}
+
+.gallery {
+    display: grid;
+    grid-template-columns: 1fr;
+    width: 100%;
+}
+
+.gallery img {
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
