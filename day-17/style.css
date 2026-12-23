@@ -167,3 +167,25 @@ footer {
     height: auto;
     display: block;
 }
+
+/* Tablet layout */
+@media (min-width: 768px) {
+
+    .site-nav {
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery img {
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .gallery .featured {
+        grid-column: span 2;
+    }
+}
