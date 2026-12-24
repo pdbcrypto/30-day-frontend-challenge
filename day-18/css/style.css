@@ -1,4 +1,5 @@
-/* Day 18: CSS Variables */
+
+/* DAY 18: CSS VARIABLES */
 
 :root {
     --primary: #1758b7;
@@ -9,23 +10,19 @@
     --font-heading: "Poppins", sans-serif;
     --font-body: "Roboto", sans-serif;
 }
+
 /* 1. GLOBAL PAGE STYLING */
 
 * {
     box-sizing: border-box;
 }
 
-html {
-    scroll-behavior: smooth;
-    scroll-padding-top: 80px;
-}
-
 body {
-    font-family: "Roboto", sans-serif;
+    font-family: var(--font-body);
     font-size: 1rem;
     line-height: 1.6;
-    color: #1a1a1a;
-    background-color: #f4f7fb;
+    color: var(--text);
+    background-color: var(--bg);
     margin: 0;
     padding: 0;
 }
@@ -33,8 +30,7 @@ body {
 /* 2. HERO SECTION */
 
 .hero {
-    background-color: #1758b7;
-
+    background-color: var(--primary);
     background-image:
         linear-gradient(
             rgba(23, 88, 183, 0.88),
@@ -44,20 +40,16 @@ body {
 
     background-size: cover;
     background-position: center;
-
-    color: #ffffff;
+    color: var(--white);
     text-align: center;
     padding: 50px 20px;
-
-    border-bottom: 6px solid #e0a526;
+    border-bottom: 6px solid var(--accent);
 }
 
-/* 3. HEADINGS AND TYPOGRAPHY */
+/* 3. HEADINGS */
 
-h1,
-h2,
-h3 {
-    font-family: "Poppins", sans-serif;
+h1, h2, h3 {
+    font-family: var(--font-heading);
 }
 
 h1 {
@@ -65,16 +57,16 @@ h1 {
     font-weight: 700;
     letter-spacing: 1px;
     text-align: center;
-    color: #ffffff;
+    color: var(--white);
 }
 
 h2 {
     font-size: 1.5rem;
     font-weight: 600;
-    color: #1758b7;
+    color: var(--primary);
     text-transform: capitalize;
     letter-spacing: 0.5px;
-    border-bottom: 3px solid #e0a526;
+    border-bottom: 3px solid var(--accent);
     padding-bottom: 8px;
     display: inline-block;
 }
@@ -82,28 +74,28 @@ h2 {
 h3 {
     font-size: 1.15rem;
     font-weight: 600;
-    color: #1758b7;
-    border-left: 4px solid #e0a526;
+    color: var(--primary);
+    border-left: 4px solid var(--accent);
     padding-left: 10px;
 }
 
-/* 4. TEXT STYLING */
+/* 4. TEXT */
 
 p {
     font-size: 1rem;
     line-height: 1.6;
     text-align: left;
-    color: #1a1a1a;
+    color: var(--text);
 }
 
 .hero p {
-    color: #ffffff;
+    color: var(--white);
     font-size: 1.1rem;
     text-align: center;
 }
 
 strong {
-    color: #1758b7;
+    color: var(--primary);
     font-weight: 600;
 }
 
@@ -114,14 +106,8 @@ li {
 
 /* 5. NAVIGATION */
 
-.navbar {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background-color: #1758b7;
-    padding: 12px;
-    text-align: center;
-
+nav {
+    margin-top: 20px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -129,27 +115,23 @@ li {
     gap: 20px;
 }
 
-.navbar a {
+nav a {
     display: inline-block;
-    color: #ffffff;
+    color: var(--white);
     text-decoration: none;
     font-weight: 600;
-    padding: 8px 15px;
+    margin: 5px 10px;
+    padding: 5px 0;
     border-bottom: 2px solid transparent;
+    transition: color 0.3s ease, border-color 0.3s ease;
 }
 
-.navbar a:hover {
-    background-color: #e0a526;
-    color: #1a1a1a;
-    border-radius: 5px;
-    border-bottom-color: #e0a526;
+nav a:hover {
+    color: var(--accent);
+    border-bottom-color: var(--accent);
 }
 
-.navbar a[aria-current="page"] {
-    border-bottom-color: #e0a526;
-}
-
-/* 6. MAIN CONTENT AND SECTIONS */
+/* 6. MAIN CONTENT */
 
 main {
     max-width: 1000px;
@@ -158,11 +140,11 @@ main {
 }
 
 section {
-    background-color: #ffffff;
+    background-color: var(--white);
     padding: 25px;
     margin-bottom: 25px;
     border-radius: 12px;
-    border-left: 5px solid #e0a526;
+    border-left: 5px solid var(--accent);
 }
 
 /* 7. PROFILE IMAGE */
@@ -179,7 +161,7 @@ figure img {
     height: auto;
     margin: 0 auto;
     border-radius: 15px;
-    border: 4px solid #e0a526;
+    border: 4px solid var(--accent);
 }
 
 figcaption {
@@ -189,7 +171,7 @@ figcaption {
     font-style: italic;
 }
 
-/* 8. WORK EXPERIENCE ARTICLES */
+/* 8. WORK EXPERIENCE */
 
 article {
     margin-bottom: 25px;
@@ -197,40 +179,34 @@ article {
 
 /* 9. EDUCATION TABLE */
 
-.table-wrapper {
-    width: 100%;
-    overflow-x: auto;
-}
-
 table {
     width: 100%;
     border-collapse: collapse;
     margin-top: 20px;
-    background-color: #ffffff;
+    background-color: var(--white);
 }
 
 caption {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-heading);
     font-weight: 600;
-    color: #1758b7;
+    color: var(--primary);
     padding: 12px;
 }
 
-th,
-td {
+th, td {
     border: 1px solid #dddddd;
     padding: 12px;
     text-align: left;
 }
 
 th {
-    background-color: #1758b7;
-    color: #ffffff;
-    font-family: "Poppins", sans-serif;
+    background-color: var(--primary);
+    color: var(--white);
+    font-family: var(--font-heading);
 }
 
 tr:nth-child(even) {
-    background-color: #f4f7fb;
+    background-color: var(--bg);
 }
 
 /* 10. CONTACT FORM */
@@ -240,15 +216,15 @@ form {
 }
 
 fieldset {
-    border: 2px solid #e0a526;
+    border: 2px solid var(--accent);
     border-radius: 10px;
     padding: 20px;
 }
 
 legend {
-    font-family: "Poppins", sans-serif;
+    font-family: var(--font-heading);
     font-weight: 600;
-    color: #1758b7;
+    color: var(--primary);
     padding: 5px 10px;
 }
 
@@ -258,57 +234,50 @@ label {
     margin-top: 15px;
 }
 
-input,
-select,
-textarea {
+input, select, textarea {
     display: block;
     width: 100%;
     padding: 12px;
     margin-top: 6px;
     border: 1px solid #cccccc;
     border-radius: 6px;
-    font-family: "Roboto", sans-serif;
+    font-family: var(--font-body);
     font-size: 1rem;
-    background-color: #ffffff;
-    color: #1a1a1a;
+    background-color: var(--white);
+    color: var(--text);
 }
 
 textarea {
     resize: vertical;
 }
 
-/* 11. KEYBOARD FOCUS ACCESSIBILITY */
-
-input:focus-visible,
-select:focus-visible,
-textarea:focus-visible,
-button:focus-visible,
-a:focus-visible {
-    outline: 3px solid #1758b7;
-    outline-offset: 3px;
+input:focus, select:focus, textarea:focus {
+    outline: 2px solid var(--primary);
+    border-color: var(--primary);
 }
 
-/* 12. BUTTONS */
+/* 11. BUTTONS */
 
 button {
-    background-color: #1758b7;
-    color: #ffffff;
+    background-color: var(--primary);
+    color: var(--white);
     border: none;
     padding: 12px 20px;
     margin: 15px 8px 0 0;
     border-radius: 6px;
-    font-family: "Roboto", sans-serif;
+    font-family: var(--font-body);
     font-size: 1rem;
     font-weight: 600;
     cursor: pointer;
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 button:hover {
-    background-color: #e0a526;
-    color: #1a1a1a;
+    background-color: var(--accent);
+    color: var(--text);
 }
 
-/* 13. VIDEO */
+/* 12. VIDEO */
 
 .intro-video {
     display: block;
@@ -317,69 +286,143 @@ button:hover {
     height: auto;
     margin: 20px auto;
     border-radius: 10px;
-    background-color: #1a1a1a;
+    background-color: var(--text);
 }
 
-/* 14. GENERAL LINKS */
+/* 13. GENERAL LINKS */
 
 a {
-    color: #1758b7;
+    color: var(--primary);
 }
 
 section a {
     overflow-wrap: anywhere;
 }
 
-/* 15. FOOTER */
+/* 14. FOOTER */
 
 footer {
-    background-color: #1758b7;
-    color: #ffffff;
+    background-color: var(--primary);
+    color: var(--white);
     text-align: center;
     padding: 20px;
-    border-top: 5px solid #e0a526;
+    border-top: 5px solid var(--accent);
 }
 
 footer p {
-    color: #ffffff;
+    color: var(--white);
     text-align: center;
     margin: 0;
 }
 
-/* 16. BACK-TO-TOP BUTTON */
+/* 15. MOBILE RESPONSIVENESS */
+
+@media (max-width: 600px) {
+    h1 {
+        font-size: 1.7rem;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+
+    .hero {
+        padding: 35px 15px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    nav a {
+        margin: 5px;
+    }
+
+    table {
+        font-size: 0.85rem;
+    }
+
+    th, td {
+        padding: 8px;
+        overflow-wrap: anywhere;
+    }
+
+    button {
+        width: 100%;
+        margin-right: 0;
+    }
+}
+
+/* 16. STICKY CV NAVIGATION */
+
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: var(--primary);
+    padding: 12px;
+    text-align: center;
+}
+
+.navbar a {
+    display: inline-block;
+    color: var(--white);
+    text-decoration: none;
+    padding: 8px 15px;
+}
+
+.navbar a:hover {
+    background-color: var(--accent);
+    color: var(--text);
+    border-radius: 5px;
+}
+
+/* 17. BACK TO TOP */
 
 .back-to-top {
     position: fixed;
     bottom: 20px;
     right: 20px;
     z-index: 200;
-    background-color: #e0a526;
-    color: #1a1a1a;
+    background-color: var(--accent);
+    color: var(--text);
     padding: 12px 18px;
     border-radius: 30px;
     text-decoration: none;
     font-weight: bold;
 }
 
-/* 17. CREATIVE WORK GALLERY */
+/* 18. FLEXBOX HEADER */
+
+header {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* 19. CV CREATIVE WORK GALLERY */
 
 .cv-gallery {
     margin: 30px 0;
     padding: 25px;
-    background-color: #ffffff;
-    border-left: 5px solid #e0a526;
+    background-color: var(--white);
+    border-left: 5px solid var(--accent);
     border-radius: 10px;
     text-align: center;
 }
 
 .cv-gallery h2 {
-    color: #1758b7;
+    color: var(--primary);
     margin-bottom: 10px;
 }
 
 .cv-gallery-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    width: 100%;
+    min-width: 0;
+    grid-template-columns: repeat(auto-fit, minmax(min(180px, 100%), 1fr));
     gap: 15px;
     margin-top: 20px;
 }
@@ -394,51 +437,7 @@ footer p {
     border-radius: 8px;
 }
 
-/* 18. MOBILE RESPONSIVENESS */
-
 @media (max-width: 600px) {
-
-    h1 {
-        font-size: 1.7rem;
-    }
-
-    h2 {
-        font-size: 1.3rem;
-    }
-
-    .hero {
-        padding: 35px 15px;
-    }
-
-    .navbar {
-        gap: 8px;
-        padding: 10px 5px;
-    }
-
-    .navbar a {
-        padding: 8px 10px;
-    }
-
-    section {
-        padding: 18px;
-    }
-
-    table {
-        font-size: 0.85rem;
-        min-width: 550px;
-    }
-
-    th,
-    td {
-        padding: 8px;
-        overflow-wrap: anywhere;
-    }
-
-    button {
-        width: 100%;
-        margin-right: 0;
-    }
-
     .cv-gallery {
         padding: 12px;
     }
