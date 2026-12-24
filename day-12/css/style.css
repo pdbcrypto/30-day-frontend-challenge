@@ -4,6 +4,11 @@
     box-sizing: border-box;
 }
 
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+
 body {
     font-family: "Roboto", sans-serif;
     font-size: 1rem;
@@ -14,7 +19,7 @@ body {
     padding: 0;
 }
 
-/* 2. HERO SECTION AND BACKGROUND IMAGE */
+/* 2. HERO SECTION */
 
 .hero {
     background-color: #1758b7;
@@ -98,22 +103,38 @@ li {
 
 /* 5. NAVIGATION */
 
-nav {
-    margin-top: 20px;
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    background-color: #1758b7;
+    padding: 12px;
+    text-align: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
 }
 
-nav a {
+.navbar a {
     display: inline-block;
     color: #ffffff;
     text-decoration: none;
     font-weight: 600;
-    margin: 5px 10px;
-    padding: 5px 0;
+    padding: 8px 15px;
     border-bottom: 2px solid transparent;
 }
 
-nav a:hover {
-    color: #e0a526;
+.navbar a:hover {
+    background-color: #e0a526;
+    color: #1a1a1a;
+    border-radius: 5px;
+    border-bottom-color: #e0a526;
+}
+
+.navbar a[aria-current="page"] {
     border-bottom-color: #e0a526;
 }
 
@@ -164,6 +185,11 @@ article {
 }
 
 /* 9. EDUCATION TABLE */
+
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
 
 table {
     width: 100%;
@@ -240,14 +266,18 @@ textarea {
     resize: vertical;
 }
 
-input:focus,
-select:focus,
-textarea:focus {
-    outline: 2px solid #1758b7;
-    border-color: #1758b7;
+/* 11. KEYBOARD FOCUS ACCESSIBILITY */
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible,
+a:focus-visible {
+    outline: 3px solid #1758b7;
+    outline-offset: 3px;
 }
 
-/* 11. BUTTONS */
+/* 12. BUTTONS */
 
 button {
     background-color: #1758b7;
@@ -267,7 +297,7 @@ button:hover {
     color: #1a1a1a;
 }
 
-/* 12. VIDEO */
+/* 13. VIDEO */
 
 .intro-video {
     display: block;
@@ -279,7 +309,7 @@ button:hover {
     background-color: #1a1a1a;
 }
 
-/* 13. GENERAL LINKS */
+/* 14. GENERAL LINKS */
 
 a {
     color: #1758b7;
@@ -289,7 +319,7 @@ section a {
     overflow-wrap: anywhere;
 }
 
-/* 14. FOOTER */
+/* 15. FOOTER */
 
 footer {
     background-color: #1758b7;
@@ -305,70 +335,8 @@ footer p {
     margin: 0;
 }
 
-/* 15. MOBILE RESPONSIVENESS */
+/* 16. BACK-TO-TOP BUTTON */
 
-@media (max-width: 600px) {
-
-    h1 {
-        font-size: 1.7rem;
-    }
-
-    h2 {
-        font-size: 1.3rem;
-    }
-
-    .hero {
-        padding: 35px 15px;
-    }
-
-    section {
-        padding: 18px;
-    }
-
-    nav a {
-        margin: 5px;
-    }
-
-    table {
-        font-size: 0.85rem;
-    }
-
-    th,
-    td {
-        padding: 8px;
-        overflow-wrap: anywhere;
-    }
-
-    button {
-        width: 100%;
-        margin-right: 0;
-    }
-}
-
-/* Day 14: Sticky CV navigation */
-.navbar {
-    position: sticky;
-    top: 0;
-    z-index: 100;
-    background-color: #1758b7;
-    padding: 12px;
-    text-align: center;
-}
-
-.navbar a {
-    display: inline-block;
-    color: white;
-    text-decoration: none;
-    padding: 8px 15px;
-}
-
-.navbar a:hover {
-    background-color: #e0a526;
-    color: #1a1a1a;
-    border-radius: 5px;
-}
-
-/* Day 14: Fixed back-to-top button */
 .back-to-top {
     position: fixed;
     bottom: 20px;
@@ -382,30 +350,7 @@ footer p {
     font-weight: bold;
 }
 
-/* Day 15: Flexbox navigation */
-nav {
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    flex-wrap: wrap;
-    gap: 20px;
-}
-
-/* Arrange navigation links horizontally */
-nav a {
-    display: inline-block;
-}
-
-/* Centre the page headings */
-header {
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
-}
-
-/* Day 16: CV Creative Work Gallery */
+/* 17. CREATIVE WORK GALLERY */
 
 .cv-gallery {
     margin: 30px 0;
@@ -427,6 +372,7 @@ header {
     gap: 15px;
     margin-top: 20px;
 }
+
 .cv-gallery-grid img {
     width: 100%;
     min-width: 0;
@@ -437,7 +383,51 @@ header {
     border-radius: 8px;
 }
 
+/* 18. MOBILE RESPONSIVENESS */
+
 @media (max-width: 600px) {
+
+    h1 {
+        font-size: 1.7rem;
+    }
+
+    h2 {
+        font-size: 1.3rem;
+    }
+
+    .hero {
+        padding: 35px 15px;
+    }
+
+    .navbar {
+        gap: 8px;
+        padding: 10px 5px;
+    }
+
+    .navbar a {
+        padding: 8px 10px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    table {
+        font-size: 0.85rem;
+        min-width: 550px;
+    }
+
+    th,
+    td {
+        padding: 8px;
+        overflow-wrap: anywhere;
+    }
+
+    button {
+        width: 100%;
+        margin-right: 0;
+    }
+
     .cv-gallery {
         padding: 12px;
     }
