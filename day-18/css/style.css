@@ -1,3 +1,14 @@
+/* Day 18: CSS Variables */
+
+:root {
+    --primary: #1758b7;
+    --accent: #e0a526;
+    --text: #1a1a1a;
+    --bg: #f4f7fb;
+    --white: #ffffff;
+    --font-heading: "Poppins", sans-serif;
+    --font-body: "Roboto", sans-serif;
+}
 /* 1. GLOBAL PAGE STYLING */
 
 * {
