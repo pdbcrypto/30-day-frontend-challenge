@@ -49,10 +49,6 @@ console.log("Division:", numberOne / numberTwo);
 // 9. JavaScript comments
 // This is a single-line comment.
 
-/*
-This is a multi-line comment.
-JavaScript ignores comments when executing code.
-*/
 
 // 10. Final message
 console.log("I am improving my JavaScript skills every day!");
