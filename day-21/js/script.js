@@ -59,10 +59,10 @@ if (scoreInput === null || scoreInput.trim() === "") {
 } else if (score >= 45) {
     console.log("Your grade is D.");
 } else {
-    console.log("Your grade is E.");
+    console.log("Your grade is F.");
 }
 
-// 6. Logical AND (&&) - Login check
+// 6. Logical AND
 const username = "Perfect";
 const password = "frontend123";
 
@@ -72,7 +72,7 @@ if (username === "Perfect" && password === "frontend123") {
     console.log("Incorrect username or password.");
 }
 
-// 7. Logical OR (||) - Weekend check
+// 7. Logical OR
 const day = "Saturday";
 
 if (day === "Saturday" || day === "Sunday") {
@@ -81,8 +81,9 @@ if (day === "Saturday" || day === "Sunday") {
     console.log("It is a weekday.");
 }
 
-// 8. Logical NOT (!) - Reverse a boolean value
+// 8. Logical NOT
 const isLearning = true;
 
 console.log("Am I not learning?", !isLearning);
 
+console.log("Day 21 JavaScript assignment completed!");
