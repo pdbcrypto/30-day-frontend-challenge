@@ -1,0 +1,110 @@
+
+/* DAY 24: JAVASCRIPT DOM STYLING */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f7fb;
+    color: #1a1a1a;
+    line-height: 1.6;
+    transition: background-color 0.4s ease;
+}
+
+header {
+    background-color: #1758b7;
+    color: white;
+    text-align: center;
+    padding: 35px 15px;
+}
+
+header h1 {
+    margin-bottom: 10px;
+}
+
+main {
+    max-width: 800px;
+    margin: 35px auto;
+    padding: 20px;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+h2 {
+    color: #1758b7;
+    margin-bottom: 15px;
+    margin-top: 20px;
+}
+
+p {
+    margin-bottom: 20px;
+}
+
+button {
+    background-color: #e0a526;
+    color: #1a1a1a;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin: 15px 0;
+}
+
+button:hover {
+    background-color: #c58b12;
+}
+
+ul {
+    list-style-position: inside;
+    margin: 15px 0;
+}
+
+li {
+    margin: 8px 0;
+}
+
+/* Highlight class for JavaScript */
+
+.highlight {
+    color: teal;
+    background-color: #e0f7f5;
+    padding: 12px;
+    border-radius: 8px;
+}
+
+/* Alternative mood backgrounds */
+
+.mood-two {
+    background-color: #fff0e6;
+}
+
+.mood-three {
+    background-color: #e9e5ff;
+}
+
+img {
+    width: 200px;
+    max-width: 100%;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+footer {
+    background-color: #1a1a1a;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+}
